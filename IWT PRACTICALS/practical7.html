@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PRACTICAL 7</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightblue;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Hover Effect */
+        button:hover {
+            background-color: blue;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Active Effect */
+        button:active {
+            background-color: red;
+        }
+
+        /* Before Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After Pseudo-element */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Image Animation */
+        img {
+            width: 200px;
+            animation: fade 3s infinite alternate;
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0.3;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Button Transition */
+        button {
+            padding: 12px 25px;
+            border: none;
+            background-color: orange;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Hover Effects and Animation</h1>
+
+    <h2>Welcome to CSS</h2>
+
+    <p>Hover over the button to see the effect.</p>
+
+    <button>Click Me</button>
+
+    <h2>Image Animation</h2>
+
+    <img src="https://img.magnific.com/free-photo/close-up-full-bloom-flower_23-2151921043.jpg?semt=ais_hybrid&w=740&q=80" alt="Sample Image">
+
+</body>
+</html>
